@@ -304,7 +304,7 @@ How do I manage campus and branch locations in Catalyst Center?
 ### ThousandEyes Specific Examples
 
 ```
-Show me how to create and manage tests with the ThousandEyes v7 API
+How do I create an API test using the ThousandEyes v7 API?
 ```
 
 ```
@@ -312,7 +312,7 @@ Find APIs for retrieving network and path visualization test results in Thousand
 ```
 
 ```
-How do I list Cloud and Enterprise Agents and assign them to tests in ThousandEyes?
+How do I assign tests to an agent in ThousandEyes?
 ```
 
 ### Intersight Specific Examples
@@ -322,11 +322,11 @@ How do I authenticate to the Intersight API using API keys and HTTP signatures?
 ```
 
 ```
-Find APIs for retrieving physical server inventory and compute summaries in Intersight
+Show me the API resource for physical server summaries.
 ```
 
 ```
-Show me how to create and deploy server profiles with the Intersight API
+How do I list server profiles?
 ```
 
 ### Security Cloud Control Specific Examples
@@ -336,49 +336,31 @@ How do I generate an API token and authenticate to Security Cloud Control?
 ```
 
 ```
-Find APIs for onboarding and managing FTD and ASA devices in Security Cloud Control
+How do I create a firewall subscription for an organization?
 ```
 
 ```
-Show me how to manage network objects and access policies with the Security Cloud Control API
+Find the endpoint that lists network and service objects.
 ```
 
 ### Secure Access Specific Examples
 
 ```
-How do I generate an API key and get an OAuth 2.0 access token for Cisco Secure Access?
+Show me the endpoint for creating an authorization token.
 ```
 
 ```
-Find APIs for creating and managing access rules and destination lists in Secure Access
+How do I create and manage access rules?
 ```
 
 ```
-Show me reporting APIs for DNS activity and top threats in Cisco Secure Access
-```
-
-### ISE Specific Examples
-
-```
-Show me ERS and OpenAPI authentication setup for Cisco ISE
-```
-
-```
-Find APIs for adding and managing network access devices in ISE
-```
-
-```
-How do I create guest users and manage endpoints with the ISE API?
+Show me the endpoint that reports top threats.
 ```
 
 ### CML Specific Examples
 
 ```
-How do I create a lab and import a topology YAML file in Cisco Modeling Labs?
-```
-
-```
-Find documentation on using the virl2_client Python library with CML
+Show me how importing a topology YAML file creates a new lab in Cisco Modeling Labs.
 ```
 
 ```
@@ -388,25 +370,25 @@ Show me how to add custom node definitions and images in CML
 ### Crosswork AI Specific Examples
 
 ```
-How do I create and run AI agents and tasks with the Crosswork AI API?
+Find the API for creating an agent task.
 ```
 
 ```
-Find APIs for configuring LLM and model providers in Crosswork AI
+How do I create or update an LLM provider and list the models available from it in Crosswork AI?
 ```
 
 ```
-Show me how to set up Data Retrieval Adapters and MCP tools in Crosswork AI
+Show me the Data Retrieval Adapters (DRA) guide for configuring retrieval through MCP tools.
 ```
 
 ### Cyber Vision Specific Examples
 
 ```
-How do I generate an API token and authenticate to the Cyber Vision API?
+How do I authenticate requests to the Cyber Vision Classic API?
 ```
 
 ```
-Find APIs for retrieving OT device inventory and vulnerabilities in Cyber Vision
+How can I retrieve the inventory of discovered OT devices?
 ```
 
 ```
@@ -420,11 +402,11 @@ How do I authenticate to SD-WAN Manager using a session cookie and XSRF token?
 ```
 
 ```
-Find device inventory and monitoring APIs for Catalyst SD-WAN Manager
+Show me the Device Inventory guide for listing and monitoring managed devices in Catalyst SD-WAN Manager.
 ```
 
 ```
-Show me how to manage configuration groups and templates with the SD-WAN Manager API
+Find the API for deploying a configuration group to devices.
 ```
 
 ### Pro Tips for Better Results
