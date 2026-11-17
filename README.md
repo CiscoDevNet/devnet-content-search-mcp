@@ -301,6 +301,114 @@ Find network topology discovery APIs for Catalyst Center
 How do I manage campus and branch locations in Catalyst Center?
 ```
 
+### ThousandEyes Specific Examples
+
+```
+How do I create an API test using the ThousandEyes v7 API?
+```
+
+```
+Find APIs for retrieving network and path visualization test results in ThousandEyes
+```
+
+```
+How do I assign tests to an agent in ThousandEyes?
+```
+
+### Intersight Specific Examples
+
+```
+How do I authenticate to the Intersight API using API keys and HTTP signatures?
+```
+
+```
+Show me the API resource for physical server summaries.
+```
+
+```
+How do I list server profiles?
+```
+
+### Security Cloud Control Specific Examples
+
+```
+How do I generate an API token and authenticate to Security Cloud Control?
+```
+
+```
+How do I create a firewall subscription for an organization?
+```
+
+```
+Find the endpoint that lists network and service objects.
+```
+
+### Secure Access Specific Examples
+
+```
+Show me the endpoint for creating an authorization token.
+```
+
+```
+How do I create and manage access rules?
+```
+
+```
+Show me the endpoint that reports top threats.
+```
+
+### CML Specific Examples
+
+```
+Show me how importing a topology YAML file creates a new lab in Cisco Modeling Labs.
+```
+
+```
+Show me how to add custom node definitions and images in CML
+```
+
+### Crosswork AI Specific Examples
+
+```
+Find the API for creating an agent task.
+```
+
+```
+How do I create or update an LLM provider and list the models available from it in Crosswork AI?
+```
+
+```
+Show me the Data Retrieval Adapters (DRA) guide for configuring retrieval through MCP tools.
+```
+
+### Cyber Vision Specific Examples
+
+```
+How do I authenticate requests to the Cyber Vision Classic API?
+```
+
+```
+How can I retrieve the inventory of discovered OT devices?
+```
+
+```
+Show me how to query network activities and flows with the Cyber Vision API
+```
+
+### Catalyst SD-WAN Manager Specific Examples
+
+```
+How do I authenticate to SD-WAN Manager using a session cookie and XSRF token?
+```
+
+```
+Show me the Device Inventory guide for listing and monitoring managed devices in Catalyst SD-WAN Manager.
+```
+
+```
+Find the API for deploying a configuration group to devices.
+```
+
 ### Pro Tips for Better Results
 
 **✅ Be Specific**: "L3 firewall rules" → Better than "firewall"  
