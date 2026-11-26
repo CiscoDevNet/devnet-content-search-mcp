@@ -388,9 +388,9 @@ Show me how to add custom node definitions and images in CML
 Find the API for creating an agent task.
 ```
 
-**LLM Providers and Models:**
+**LLM Providers:**
 ```
-How do I create or update an LLM provider and list the models available from it in Crosswork AI?
+How do I create or update an LLM provider in Crosswork AI?
 ```
 
 **Data Retrieval Adapters:**
