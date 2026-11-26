@@ -14,13 +14,13 @@ This MCP server acts as a bridge between AI-powered development environments and
 
 ## Key Features
 
-- **Comprehensive API Search**: Access Meraki and Catalyst Center API documentation with intelligent keyword search
-- **Precise Operation Lookup**: Retrieve specific API endpoints using operation IDs for exact matches  
+- **Comprehensive Documentation Search**: Search Cisco Meraki, Catalyst Center, ThousandEyes, Catalyst SD-WAN, CML, Security Cloud Control, Cloud Security, Intersight, Crosswork AI, and Cyber Vision documentation
+- **Precise Operation Lookup**: Retrieve specific API endpoints using operation IDs for exact matches across supported products
 - **Rich Documentation Context**: Get complete OpenAPI specifications, code examples, and implementation guides
 - **AI-Optimized Responses**: Structured data format designed for seamless AI assistant integration
 - **Real-time Access**: Direct connection to latest DevNet documentation and API specifications
 - **Experimental**: Example agents and prompts for complex scenarios — see [Experimental reference: Example agents and prompts](EXPERIMENTAL_AGENTS_REFERENCE.md)
-- **Expanding Platform Support**: Currently supports Meraki & Catalyst Center APIs, with additional Cisco platforms coming soon
+- **Expanding Platform Support**: Search tools cover the Cisco products listed above, with additional Cisco platforms coming soon
 
 > **Need a specific product API?** [Create an issue](https://github.com/CiscoDevNet/devnet-content-search-mcp/issues) to help us prioritize which APIs to add next!
 
@@ -301,6 +301,138 @@ Find network topology discovery APIs for Catalyst Center
 How do I manage campus and branch locations in Catalyst Center?
 ```
 
+### ThousandEyes Specific Examples
+
+**API Test Setup:**
+```
+How do I create an API test using the ThousandEyes v7 API?
+```
+
+**Test Results and Visualization:**
+```
+Find APIs for retrieving network and path visualization test results in ThousandEyes
+```
+
+**Agent Assignment:**
+```
+How do I assign tests to an agent in ThousandEyes?
+```
+
+### Intersight Specific Examples
+
+**Authentication:**
+```
+How do I authenticate to the Intersight API using API keys and HTTP signatures?
+```
+
+**Physical Server Inventory:**
+```
+Show me the API resource for physical server summaries.
+```
+
+**Server Profiles:**
+```
+How do I list server profiles?
+```
+
+### Security Cloud Control Specific Examples
+
+**Authentication:**
+```
+How do I generate an API token and authenticate to Security Cloud Control?
+```
+
+**Firewall Subscriptions:**
+```
+How do I create a firewall subscription for an organization?
+```
+
+**Network and Service Objects:**
+```
+Find the endpoint that lists network and service objects.
+```
+
+### Secure Access Specific Examples
+
+**Authorization:**
+```
+Show me the endpoint for creating an authorization token.
+```
+
+**Access Rules:**
+```
+How do I create and manage access rules?
+```
+
+**Threat Reporting:**
+```
+Show me the endpoint that reports top threats.
+```
+
+### CML Specific Examples
+
+**Topology Import:**
+```
+Show me how importing a topology YAML file creates a new lab in Cisco Modeling Labs.
+```
+
+**Custom Node Definitions and Images:**
+```
+Show me how to add custom node definitions and images in CML
+```
+
+### Crosswork AI Specific Examples
+
+**Agent Tasks:**
+```
+Find the API for creating an agent task.
+```
+
+**LLM Providers and Models:**
+```
+How do I create or update an LLM provider and list the models available from it in Crosswork AI?
+```
+
+**Data Retrieval Adapters:**
+```
+Show me the Data Retrieval Adapters (DRA) guide for configuring retrieval through MCP tools.
+```
+
+### Cyber Vision Specific Examples
+
+**Authentication:**
+```
+How do I authenticate requests to the Cyber Vision Classic API?
+```
+
+**OT Device Inventory:**
+```
+How can I retrieve the inventory of discovered OT devices?
+```
+
+**Network Activities and Flows:**
+```
+Show me how to query network activities and flows with the Cyber Vision API
+```
+
+### Catalyst SD-WAN Manager Specific Examples
+
+**Authentication:**
+```
+How do I authenticate to SD-WAN Manager using a session cookie and XSRF token?
+```
+
+**Device Inventory:**
+```
+Show me the Device Inventory guide for listing and monitoring managed devices in Catalyst SD-WAN Manager.
+```
+
+**Configuration Deployment:**
+```
+Find the API for deploying a configuration group to devices.
+```
+
+
 ### Pro Tips for Better Results
 
 **✅ Be Specific**: "L3 firewall rules" → Better than "firewall"  
@@ -317,49 +449,61 @@ For users who prefer direct tool invocation:
 
 ## Available Tools
 
-### Meraki API Documentation Search
-**Tool ID**: `Meraki-API-Doc-Search`
+The server exposes product-specific search tools and, where an API catalog supports it, operation ID lookup tools.
+
+| Product | Search tool | Operation ID lookup |
+|---------|-------------|---------------------|
+| Cisco Meraki Dashboard | `Meraki-API-Doc-Search` | `Meraki-API-OperationId-Search` |
+| Cisco Catalyst Center | `CatalystCenter-API-Doc-Search` | `CatalystCenter-API-OperationId-Search` |
+| Cisco ThousandEyes | `ThousandEyes-API-Doc-Search` | `ThousandEyes-API-OperationId-Search` |
+| Cisco Catalyst SD-WAN Manager (vManage) | `Catalyst-SD-WAN-Doc-Search` | `Catalyst-SD-WAN-API-OperationId-Search` |
+| Cisco Modeling Labs (CML) | `CML-Doc-Search` | — |
+| Cisco Security Cloud Control | `Security-Cloud-Control-Doc-Search` | `Security-Cloud-Control-API-OperationId-Search` |
+| Cisco Cloud Security | `Cloud-Security-Doc-Search` | `Cloud-Security-API-OperationId-Search` |
+| Cisco Intersight | `Cisco-Intersight-Doc-Search` | `Cisco-Intersight-OperationId-Search` |
+| Cisco Crosswork AI | `Cisco-Crosswork-AI-Doc-Search` | `Cisco-Crosswork-AI-OperationId-Search` |
+| Cisco Cyber Vision | `Cisco-Cyber-Vision-Doc-Search` | `Cisco-Cyber-Vision-OperationId-Search` |
 
 <details>
 <summary>Tool Details and Parameters</summary>
 
-Search comprehensive Meraki API documentation covering network infrastructure management, security policies, wireless configuration, and monitoring capabilities.
+Product search tools find API specifications, guides, tutorials, and other documentation for the selected Cisco product. Use the product-specific search tool from the table above.
 
 **Parameters:**
-- `keyword` (required): Search terms for finding relevant documentation
-- `return_api_only` (optional): Set to `true` for API specs only, `false` for complete documentation context
-- `top_k` (optional): Number of results to return (default: 3, max: 10)
+- `keyword` (required): Search terms describing the product documentation, API, operation, resource, or task. Must be 1–256 characters.
+- `top_k` (optional): Number of results to return (default: 3, range: 1–10).
+- `return_api_only` (optional): Set to `true` to return API-specific documentation only; set to `false` to include relevant guides and tutorials (default: `true`).
 
-**Use Cases:**
-- Finding API endpoints for specific network operations
-- Understanding authentication and authorization methods  
-- Exploring webhook and event handling capabilities
-- Discovering monitoring and analytics APIs
+Operation ID lookup tools retrieve a specific API operation from a supported API catalog. Use the product-specific lookup tool from the table above.
+
+**Parameters:**
+- `operation_id` (required): Exact OpenAPI `operationId` for the API operation (1–256 characters).
 
 </details>
 
 <details>
 <summary>Response Format and Example</summary>
 
-**Response Structure:**
-All responses include structured data with these key fields:
+The MCP response includes a human-readable `content` block and may include `structuredContent`. The structured content contains a `result` array. Each record requires `name` and `description`; the remaining fields depend on the document or API returned.
 
 **Core Information:**
-- `name`: Document or API endpoint title
-- `description`: Brief summary of functionality
-- `content`: Full text content when applicable
+- `name`: Document or API operation title
+- `description`: Summary of the document or operation
+- `content`: Full document text when available
 
 **Metadata:**
-- `products`: Associated Cisco product lines
-- `tags`: Searchable keywords and categories  
-- `categories`: Primary classification (e.g., "Networking", "Security")
+- `products`: Associated Cisco products
+- `tags`: Searchable keywords or labels
+- `categories`: Document classification
 
 **API-Specific Fields:**
-- `api_path`: RESTful endpoint URL pattern
-- `api_method`: HTTP verb (GET, POST, PUT, DELETE)
-- `api_operation_id`: Unique OpenAPI operation identifier
-- `openapi_specification`: Complete API specification (JSON string)
-- `documentation_url`: Direct link to official documentation
+- `api_path`: API endpoint path
+- `api_method`: HTTP method
+- `api_operation_id`: OpenAPI operation identifier
+- `api_description`, `api_summary`, `api_tags`: API description, summary, and tags
+- `api_doc_hierarchy`: Location of the item in the documentation hierarchy
+- `openapi_specification`: OpenAPI specification for the operation, when available
+- `documentation_url`: Link to the relevant documentation
 
 **Sample Response:**
 ```json
@@ -393,45 +537,6 @@ All responses include structured data with these key fields:
   }
 }
 ```
-
-</details>
-
-### Catalyst Center API Documentation Search  
-**Tool ID**: `CatalystCenter-API-Doc-Search`
-
-<details>
-<summary>Tool Details and Parameters</summary>
-
-Access Catalyst Center API documentation for enterprise network management, automation workflows, and infrastructure orchestration.
-
-**Parameters:**
-- `keyword` (required): Search terms for relevant documentation
-- `return_api_only` (optional): Filter for API specifications vs. general documentation  
-- `top_k` (optional): Maximum results to return
-
-**Use Cases:**
-- Network device management and configuration
-- Policy and compliance automation
-- Performance monitoring and analytics
-- Troubleshooting and diagnostic tools
-
-</details>
-
-### Meraki Operation ID Lookup
-**Tool ID**: `Meraki-API-OperationId-Search` 
-
-<details>
-<summary>Tool Details and Parameters</summary>
-
-Retrieve specific API endpoint details using exact operation identifiers for precise documentation lookup.
-
-**Parameters:**
-- `operation_id` (required): The exact OpenAPI operation ID (e.g., `createNetworkMerakiAuthUser`)
-
-**Use Cases:**
-- Getting complete specifications for known API operations
-- Validating parameter requirements and response formats
-- Finding related endpoints and dependencies
 
 </details>
 
